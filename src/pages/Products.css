@@ -1,0 +1,103 @@
+/* =========================
+   PRODUCTS PAGE RESET
+========================= */
+.products-container {
+  min-height: 100vh;
+  padding: 2rem;
+  background: #f5f7fa; /* clean neutral background */
+}
+
+/* RESET leaked global styles */
+
+
+.products-container input {
+  all: unset;
+}
+
+/* =========================
+   PRODUCTS GRID
+========================= */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =========================
+   PRODUCT CARD FIX (override)
+========================= */
+.products-container .product-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.products-container .product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+.products-container .product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 0.8rem;
+}
+
+.products-container .product-card h3 {
+  font-size: 1.05rem;
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.products-container .product-card p {
+  font-size: 0.95rem;
+  margin: 0.3rem 0 0.8rem;
+  color: #555;
+}
+
+/* =========================
+   ADD TO CART BUTTON
+========================= */
+.products-container .add-to-cart-btn {
+  background: #2e7d32;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.products-container .add-to-cart-btn:hover {
+  background: #1b5e20;
+  transform: scale(1.05);
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 600px) {
+  .products-container {
+    padding: 1rem;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+  }
+  
+  .products-container .product-card h3 {
+    font-size: 0.95rem;
+  }
+  
+  .products-container .product-card img {
+    height: 140px;
+  }
+}

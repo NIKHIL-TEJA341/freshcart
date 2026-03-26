@@ -1,0 +1,69 @@
+/* =========================
+   CHECKOUT PAGE
+========================= */
+.checkout {
+  min-height: calc(100vh - 90px); /* leaves space for navbar */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 2rem;
+  text-align: center;
+}
+
+/* =========================
+   TITLE
+========================= */
+.checkout h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.6rem;
+  color: #2b2f38;
+}
+
+/* =========================
+   QR IMAGE (CARD STYLE)
+========================= */
+.checkout img {
+  width: 220px;
+  height: 220px;
+  object-fit: contain;
+
+  background: #ffffff;
+  padding: 1.2rem;
+  border-radius: 18px;
+
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.18);
+  margin-bottom: 1.4rem;
+}
+
+/* =========================
+   INSTRUCTION TEXT
+========================= */
+.checkout p {
+  font-size: 1rem;
+  color: #333;
+  margin: 0.4rem 0;
+}
+
+/* Success message emphasis */
+.checkout p:last-child {
+  margin-top: 0.8rem;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 480px) {
+  .checkout h2 {
+    font-size: 1.6rem;
+  }
+
+  .checkout img {
+    width: 190px;
+    height: 190px;
+  }
+}
